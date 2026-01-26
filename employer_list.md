@@ -1,5 +1,5 @@
 
-# Large Firms
+# Wine Shipping and Ecommerce Organizations
 
 ## Biagi Bros in Napa County
 
@@ -49,46 +49,48 @@
     - Headcount in Napa is likely in the tens (not hundreds), but focused on high‑value, fine‑wine consolidation and national distribution, so the dollar value of wine moving through the facility is high relative to its physical size.[^11][^10]
 
 ## G3 Enterprises in American Canyon
-    - Part of a broader wine‑industry group; the American Canyon 3PL warehouse is one of several large regional facilities, serving multiple major wine brands.[^12]
-    - G3 Enterprises – American Canyon facility offering 3PL warehouse services, including storage, handling, and distribution tailored to wine and beverage producers.[^1]
-    - Local staff are likely in the dozens, with large annual volume in case‑goods storage and bulk movements tied to national retail and DTC channels.[^12]
-- G3 Enterprises – American Canyon
-    - Part of a broader wine‑industry group; the American Canyon 3PL warehouse is one of several large regional facilities, serving multiple major wine brands.[^12]
-    - Local staff are likely in the dozens, with large annual volume in case‑goods storage and bulk movements tied to national retail and DTC channels.[^12]
+- Part of a broader wine‑industry group; the American Canyon 3PL warehouse is one of several large regional facilities, serving multiple major wine brands.[^12]
+- G3 Enterprises – American Canyon facility offering 3PL warehouse services, including storage, handling, and distribution tailored to wine and beverage producers.[^1]
+- Local staff are likely in the dozens, with large annual volume in case‑goods storage and bulk movements tied to national retail and DTC channels.[^12]
 
-# Smaller Firms
 
-## Buske Logistics
+## Smaller Firms
+
+### Buske Logistics
 - Buske Logistics – Napa (top-20 private 3PL with warehousing, fulfillment, co‑packing, and transportation; supports food \& beverage and retail).[^5]
 
-## K \& B Logistic Inc
+### K \& B Logistic Inc
 - K \& B Logistic Inc – American Canyon-based logistics company centered on transportation and supply-chain management.[^9]
 
-## Orion Warehousing Services
+### Orion Warehousing Services
 - Orion Warehousing Services (American Canyon, serving Napa; wine case goods storage, barrel handling, dry-goods logistics, and inventory management).[^7]
 - Orion Warehousing Services – American Canyon operation dedicated to wine case goods and barrels, with storage, logistics, and inventory management for wineries.[^3]
 
-## PCT Logistics
+### PCT Logistics
 - PCT Logistics – Napa terminal (refrigerated less‑than‑truckload wine transport, wine-freight consolidation, serving Napa and broader West Coast).[^6]
 
-## Priority One Logistics
+### Priority One Logistics
 - Priority One Logistics – Movers and packers in American Canyon with decades of experience in local relocation and related logistics services.[^10]
 
-## Unis Logistics
+### Unis Logistics
 - Unis Logistics – American Canyon 3PL site providing warehousing, distribution, and broader supply-chain solutions, suitable for e‑commerce and B2B distribution.[^2]
 Direct-to-consumer/e‑commerce fulfillment
 
-## VinFillment
+### VinFillment
 - VinFillment – 3PL and fulfillment warehouse in American Canyon that offers storage capacity and logistics/fulfillment services, often used by beverage brands.[^6]
 Direct-to-consumer/e‑commerce fulfillment
 
-## VinLux Transport
+### VinLux Transport
 - VinLux Transport – Fine-wine transport company with an American Canyon facility, focused on concierge-level service and next-day coverage across much of California.[^7]
 VinLux for fine-wine distribution;
 
-## Valley Wine Warehouse
+### Valley Wine Warehouse
 - Valley Wine Warehouse – American Canyon wine-storage and logistics provider emphasizing secure, quality-focused storage and handling.[^8]
 
 
-## Wineshipping
+### Wineshipping
 - Wineshipping – Napa (tech-enabled 3PL for wineries, breweries, and distilleries, focusing on fulfillment and compliance).[^8]
+
+# Manufacturing Organizations
+
+## Collins Aerospace
